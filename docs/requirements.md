@@ -1,0 +1,5 @@
+- The application shall show a non-interactive map of Tehran in a web browser.
+- The map shall show Tehran's 22 municipal districts with their boundaries.
+- For each district, the map shall show current temperature, air quality, and rain or snowfall, using Open-Meteo data at the district's center point.
+- The map shall show Tehran Metro lines from static GeoJSON data.
+- Other public transportation systems may be added in the future.
