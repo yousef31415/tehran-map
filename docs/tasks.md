@@ -7,8 +7,8 @@ Legend: `[ ]` not started, `[*]` completed.
 Development order follows the dependencies listed for each task. Work on one task at a time. For each task, the tests are written and approved before implementation starts.
 
 ## Task 1: Project scaffold
-- [ ] Create `app/` with TypeScript, Vite, and Leaflet.
-- [ ] Add `index.html` with a full-page map container.
+- [*] Create `app/` with TypeScript, Vite, and Leaflet.
+- [*] Add `index.html` with a full-page map container.
 - Depends on: none.
 - Acceptance: `npm run dev` starts, and a blank map centered on Tehran appears in the browser.
 
